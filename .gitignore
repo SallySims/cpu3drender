@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.egg-info/
+*.nbi
+*.nbc
+build/
+dist/
+
+# local outputs and personal files
+cpu3drender_output/
+test_output/
+*.edits.json
+.vscode/
+.idea/

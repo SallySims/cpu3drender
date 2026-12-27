@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cpu3drender"
+version = "0.2.0"
+description = "CPU-only 3D renderer, live viewer and scene editor (NumPy + Numba) that runs Blender-style scene scripts without Blender"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Sally Sonia Simmons", email = "s.simmons1@lse.ac.uk" }]
+requires-python = ">=3.10"
+dependencies = ["numpy", "numba"]
+
+[project.optional-dependencies]
+video  = ["imageio", "imageio-ffmpeg", "pillow"]   # --video, --save
+viewer = ["pygame"]                                 # live viewer + editor window
+all    = ["cpu3drender[video,viewer]"]
+dev    = ["pytest", "cpu3drender[video]"]
+
+[project.scripts]
+cpu3drender-blender = "cpu3drender.cli_blender:main"
+cpu3drender-bench   = "cpu3drender.cli_bench:main"
+cpu3drender-view    = "cpu3drender.cli_viewer:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
