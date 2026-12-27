@@ -1,10 +1,10 @@
 # cpu3drender
 
 [![PyPI](https://img.shields.io/pypi/v/cpu3drender)](https://pypi.org/project/cpu3drender/)
-[![tests](https://github.com/sallysims/cpu3drender/actions/workflows/tests.yml/badge.svg)](https://github.com/sallysims/cpu3drender/actions)
+[![tests](https://github.com/SallySims/cpu3drender/actions/workflows/tests.yml/badge.svg)](https://github.com/SallySims/cpu3drender/actions)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-![Flat colours (v0.1) versus the full-quality renderer (v0.2)](https://raw.githubusercontent.com/sallysims/cpu3drender/main/docs/before_after.png)
+![Flat colours (v0.1) versus the full-quality renderer (v0.2)](https://raw.githubusercontent.com/SallySims/cpu3drender/main/docs/before_after.png)
 
 A CPU-only 3D renderer, live viewer and scene editor written in Python (NumPy + Numba). The scene is stored
 as flat columns of numbers (struct-of-arrays), culled and binned into screen tiles, then rasterised in
@@ -98,8 +98,8 @@ a transform with ESC, and shadows come only from the strongest sun/area light.
 ## Examples
 | | |
 |---|---|
-| [`examples/cat_leap`](examples/cat_leap) - a cat leaps across a canyon (built only from spheres, cones and cylinders) | ![cat leap](https://raw.githubusercontent.com/sallysims/cpu3drender/main/docs/cat_leap_preview.png) |
-| [`examples/hawkeye`](examples/hawkeye) - an archer shot with lights, fog, a glowing arrow and a moving camera | ![the live viewer and editor](https://raw.githubusercontent.com/sallysims/cpu3drender/main/docs/viewer_editor_screenshot.png) |
+| [`examples/cat_leap`](examples/cat_leap) - a cat leaps across a canyon (built only from spheres, cones and cylinders) | ![cat leap](https://raw.githubusercontent.com/SallySims/cpu3drender/main/docs/cat_leap_preview.png) |
+| [`examples/hawkeye`](examples/hawkeye) - an archer shot with lights, fog, a glowing arrow and a moving camera | ![the live viewer and editor](https://raw.githubusercontent.com/SallySims/cpu3drender/main/docs/viewer_editor_screenshot.png) |
 
 Videos rendered by the package: [`docs/cat_leap.mp4`](docs/cat_leap.mp4), [`docs/hawkeye_preview.mp4`](docs/hawkeye_preview.mp4).
 
